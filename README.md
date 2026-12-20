@@ -1,5 +1,15 @@
-# PRÁCTICA 3 - MÁQUINA EXPENDEDORA
-## Realizado por Manuel Martínez Arranz (m.martineza.2024@alumnos.urjc.es)
+# MÁQUINA EXPENDEDORA
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Arduino Threads](https://img.shields.io/badge/Arduino%20Threads-008184?style=for-the-badge&logo=clockify&logoColor=white)
+![AVR](https://img.shields.io/badge/AVR-Watchdog-D97706?style=for-the-badge)
+![Sensors](https://img.shields.io/badge/Sensors-DHT11%20%7C%20HC--SR04-5C6BC0?style=for-the-badge)
+![FSM](https://img.shields.io/badge/Architecture-FSM-6A1B9A?style=for-the-badge)
+![Interrupts](https://img.shields.io/badge/Hardware-Interrupts-C62828?style=for-the-badge)
+![Non-blocking](https://img.shields.io/badge/Timing-Non--Blocking-00695C?style=for-the-badge)
+![Completed](https://img.shields.io/badge/Completed-2E7D32?style=for-the-badge&logo=checkmarx&logoColor=white)
+
+**Manuel Martínez Arranz** — <a href="https://github.com/manuelma14"><img src="https://img.shields.io/badge/manuelma14-556B2F?style=for-the-badge&logo=github&logoColor=white" align="absmiddle" height="24" alt="Manu" /></a> <a href="mailto:manuelma.profesional@gmail.com"><img src="https://img.shields.io/badge/manuelma.profesional@gmail.com-556B2F?style=for-the-badge&logo=gmail&logoColor=white" align="absmiddle" height="24" alt="Email Manu" /></a>
 
 ## COMPONENTES INICIALES
 
