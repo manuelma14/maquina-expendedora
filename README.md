@@ -11,9 +11,7 @@
 
 **Manuel Martínez Arranz** — <a href="https://github.com/manuelma14"><img src="https://img.shields.io/badge/manuelma14-556B2F?style=for-the-badge&logo=github&logoColor=white" align="absmiddle" height="24" alt="Manu" /></a> <a href="mailto:manuelma.profesional@gmail.com"><img src="https://img.shields.io/badge/manuelma.profesional@gmail.com-556B2F?style=for-the-badge&logo=gmail&logoColor=white" align="absmiddle" height="24" alt="Email Manu" /></a>
 
-## COMPONENTES INICIALES
-
-![](https://github.com/manuelma14/maquina-expendedora/blob/main/img/previo.png)
+[![Máquina expendedora - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1797847041/video_to_markdown/images/youtube--nIHaXGkXYD8-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=nIHaXGkXYD8 "Máquina expendedora - YouTube")
 
 ## ESQUEMÁTICO
 
